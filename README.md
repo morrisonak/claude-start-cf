@@ -48,13 +48,14 @@ npx degit morrisonak/claude-start-cf my-app
 cd my-app
 
 # Install dependencies
-npm install
+npm ci
 
 # Create Cloudflare resources
 wrangler d1 create my-db
 wrangler r2 bucket create my-bucket
 
 # Update wrangler.jsonc with your database_id and bucket name
+npm run cf-typegen
 
 # Deploy
 npm run deploy
